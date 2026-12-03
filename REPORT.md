@@ -1,6 +1,6 @@
 # QA Relocation Job Digest
 
-_Updated 2026-12-02 01:58 UTC · 25 new · 176 active matches_
+_Updated 2026-12-03 06:54 UTC · 26 new · 184 active matches_
 
 Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-living floor.
 
@@ -22,31 +22,32 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 
 | Score | Role | Location | Source | Salary | Reloc | Posted |
 |------:|------|----------|--------|--------|-------|--------|
-| 10 | QA CSV Specialist – execution systems and automation<br><sub>BioTalent · </sub> | Belgium | freehire | _not stated_ | — | 2026-12-02 |
-| 25 | [Customer Engagement \| Aarhus, Aalborg or Copenhagen \| Full-time](https://europa.eu/eures/portal/jv-se/jv-detail/YzI5ZmM5NmUtMGY1Mi00NDhkLThlNDAtM2IwNDQxYTI2MjEzIDc)<br><sub>Fellowmind DK - Frb. · playwright, cypress, postman, test automation, ci/cd</sub> | Denmark | eures | _not stated_ | — | 2026-12-01 |
-| 21 | QA Automation Architect<br><sub>Kingfisher IT · selenium, playwright, cypress, ci/cd, docker</sub> | Belgium | freehire | _not stated_ | — | 2026-12-01 |
-| 21 | QA Automation Architect<br><sub>Kingfisher Recruitment · selenium, playwright, cypress, ci/cd, docker</sub> | Belgium | freehire | _not stated_ | — | 2026-12-01 |
-| 21 | [Test Automation Engineer](https://europa.eu/eures/portal/jv-se/jv-detail/NjhmNjlmOTQtZjc5YS00N2U0LTljN2EtNTgyN2Q0YzZmM2E5IDM)<br><sub>ictjob.be · selenium, playwright, test automation, java, sql</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Test Automation Engineer](https://europa.eu/eures/portal/jv-se/jv-detail/ZTM1NzU1YTMtZjEyOC00MGQwLWI3MjctMmQyMzQyNTkwNzg3IDM)<br><sub>Kwery · selenium, playwright, test automation, java, sql</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Medior of Senior System QA Engineer (Python & Automation Testing) – Regio Roeselare](https://europa.eu/eures/portal/jv-se/jv-detail/NGY5MmI5MWItODk0Yy00ZjA1LTk1YTMtMjNkMDczOTYxOTI4IDM)<br><sub>Experis IT · selenium, playwright, cypress, python, bdd</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Senior System QA Engineer (Python & Automation Testing) – Regio Roeselare](https://europa.eu/eures/portal/jv-se/jv-detail/NTM1M2Y1YmQtMzc4My00MWQ4LTk2YmMtMmQwNDIwNTJhMzE5IDM)<br><sub>EXPERIS BELGIUM · selenium, playwright, cypress, python, bdd</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Senior Software Test Engineer](https://europa.eu/eures/portal/jv-se/jv-detail/MDExMjRmOGUtNTViNi00ZGEzLWI4OGItNGYwY2I1ZjQyYzA3IDM)<br><sub>Kingfisher Recruitment · selenium, playwright, cypress, ci/cd, docker</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Software Automation Test Engineer](https://europa.eu/eures/portal/jv-se/jv-detail/NmFlZmRjNWEtNTdiZi00YTJkLWFjNjktZmJlNTQ3NGIxYzY1IDM)<br><sub>Kingfisher Recruitment · selenium, playwright, cypress, ci/cd, docker</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 13 | [Test Lead for Android-based Communication Systems](https://arbetsformedlingen.se/platsbanken/annonser/31799543)<br><sub>Infotiv AB · appium, ci/cd, jenkins, python</sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-12-01T11:16:29 |
-| 12 | [QA Engineer  Web & Mobile](https://arbetsformedlingen.se/platsbanken/annonser/31801362)<br><sub>Soros Consulting AB · postman, agile</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-12-01T14:33:20 |
-| 10 | [QA/QC Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31799459)<br><sub>Gemkom Engineering and Machinery Filial · </sub> | Boden, Sweden | platsbanken | _not stated_ | — | 2026-12-01T11:12:45 |
-| 10 | [Senior testingenjör inom testautomation och OpenStack](https://arbetsformedlingen.se/platsbanken/annonser/31802303)<br><sub>NDP IT AB · </sub> | Helsingborg, Sweden | platsbanken | _not stated_ | — | 2026-12-01T16:17:22 |
-| 10 | [Test Engineer - Bus Chassis Testing](https://arbetsformedlingen.se/platsbanken/annonser/31800684)<br><sub>Scania CV Aktiebolag · </sub> | Södertälje, Sweden | platsbanken | _not stated_ | — | 2026-12-01T13:15:05 |
-| 10 | [Testingenjör Elkraft & Stationsautomation - Test Engineer - Electrical](https://arbetsformedlingen.se/platsbanken/annonser/31802883)<br><sub>Hykmann Global Business Solutions AB · </sub> | Västerås, Sweden | platsbanken | _not stated_ | — | 2026-12-01T20:56:07 |
-| 10 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31799956)<br><sub>SAAB Aktiebolag · </sub> | Linköping, Sweden | platsbanken | _not stated_ | — | 2026-12-01T11:47:40 |
-| 10 | [Supplier Quality Engineer - Surface Treatment](https://arbetsformedlingen.se/platsbanken/annonser/31798227)<br><sub>Volvo Business Services Aktiebolag · </sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-12-01T09:25:07 |
-| 10 | QA Qualification Engineer<br><sub>Panda International · </sub> | Gent, Belgium | freehire | _not stated_ | — | 2026-12-01 |
-| 10 | QA/QC Engineer<br><sub>Gemkom Engineering & Machinery Filial · </sub> | Boden, Sweden | freehire | _not stated_ | — | 2026-12-01 |
-| 10 | QA Tech<br><sub>Baxter A/S · </sub> | Denmark | freehire | _not stated_ | — | 2026-12-01 |
-| 9 | [Software Tester for Mission-Critical Communication Systems](https://arbetsformedlingen.se/platsbanken/annonser/31799765)<br><sub>Infotiv AB · python</sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-12-01T11:30:42 |
-| 7 | QA Tester: Paid App Testing, Flexible Schedule<br><sub>Global App Testing · </sub> | Belgium | freehire | _not stated_ | remote | 2026-12-01 |
-| 17 | QA Automation specialist<br><sub>Tecsys Inc. · selenium, playwright, kubernetes, python, sql</sub> | Montreal, Canada | freehire | _not stated_ | remote | 2026-11-30 |
-| 10 | QA Specialist<br><sub>tateandlyle · </sub> | Koog aan de Zaan, Netherlands | freehire | _not stated_ | — | 2026-11-30 |
+| 20 | [Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31808334)<br><sub>Bytelope AB · playwright, postman, ci/cd, java, javascript</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-12-03T07:06:25 |
+| 10 | [Quality Assurance Engeneer](https://arbeidsplassen.nav.no/stillinger/stilling/1422f5bb-dc1f-4d4d-b43c-90bcd78b9c5b)<br><sub>Kongsberg Gruppen Kongsberg Defence & Aerospace - Missiles & Aerostructures, Arsenalet · </sub> | Kongsberg, Norway | nav | _not stated_ | — | 2026-12-03 |
+| 10 | QA CAR-T Qualification Engineer \| Data Integrity & CAPA<br><sub>Pauwels Consulting · </sub> | Belgium | freehire | _not stated_ | — | 2026-12-03 |
+| 15 | QA Engineer<br><sub>S4D · cypress, sql, agile</sub> | Amsterdam, Netherlands | freehire | _not stated_ | — | 2026-12-02 |
+| 12 | [Erfaren Test Engineer med fokus på testautomation och kvalitet](https://arbetsformedlingen.se/platsbanken/annonser/31806468)<br><sub>Gigstep AB · python</sub> | Lund, Sweden | platsbanken | _not stated_ | — | 2026-12-02T14:37:21 |
+| 10 | [QA Tech](https://arbetsformedlingen.se/platsbanken/annonser/31806878)<br><sub>Baxter Medical Aktiebolag · </sub> | Luleå, Sweden | platsbanken | _not stated_ | — | 2026-12-02T15:24:00 |
+| 10 | [QA & Support Specialist](https://arbetsformedlingen.se/platsbanken/annonser/31804198)<br><sub>Edge of Talent AB · </sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-12-02T10:00:18 |
+| 10 | [Senior Hardware Test Engineer - 21114](https://arbetsformedlingen.se/platsbanken/annonser/31803463)<br><sub>Veritaz AB · </sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-12-02T08:16:05 |
+| 10 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31804793)<br><sub>NXT Interim Malmö AB · </sub> | Karlskrona, Sweden | platsbanken | _not stated_ | — | 2026-12-02T11:05:25 |
+| 10 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31803980)<br><sub>UNIK Resurs i Sverige AB · </sub> | Karlskrona, Sweden | platsbanken | _not stated_ | — | 2026-12-02T09:37:28 |
+| 10 | [Supplier Quality Engineer  Leverantörskvalitet & Tillverkningsindustri](https://arbetsformedlingen.se/platsbanken/annonser/31808102)<br><sub>Hykmann Global Business Solutions AB · </sub> | Karlskrona, Sweden | platsbanken | _not stated_ | — | 2026-12-02T21:25:35 |
+| 10 | [Test Engineer](https://arbeidsplassen.nav.no/stillinger/stilling/fd8b736d-f149-4edf-aa2a-c6f1d905238b)<br><sub>NES ADVANTAGE AS · </sub> | Kristiansand S, Norway | nav | _not stated_ | — | 2026-12-02 |
+| 10 | QA Specialist Farmaceutische Productie - GMP (Vast of freelance)<br><sub>EngiFlex · </sub> | Geel, Belgium | freehire | _not stated_ | — | 2026-12-02 |
+| 10 | QA Validation Engineer - Life Sciences (Flanders)<br><sub>ALTEN · </sub> | Belgium | freehire | _not stated_ | — | 2026-12-02 |
+| 10 | QA Tech<br><sub>BAXTER Liko AB · </sub> | Luleå, Sweden | freehire | _not stated_ | — | 2026-12-02 |
+| 10 | QA & Support Specialist<br><sub>Edge of Talent · </sub> | Stockholm, Sweden | freehire | _not stated_ | — | 2026-12-02 |
+| 10 | [Sikre kvalitet i komplekse systemer – Vi søker Quality Assurance Ingeniør](https://europa.eu/eures/portal/jv-se/jv-detail/MTQyMmY1YmItZGMxZi00ZDRkLWI0M2MtOTBiY2Q3OGI5YzViIDI2MQ)<br><sub> · </sub> | Norway | eures | _not stated_ | — | 2026-12-02 |
+| 10 | [Quality Assurance medewerker](https://europa.eu/eures/portal/jv-se/jv-detail/YmUxYjZhZTAtNGQ5Yi00Yzg2LTgwMGEtMTc5N2Y4MWJmY2RhIDM)<br><sub>Let's Work · </sub> | Belgium | eures | _not stated_ | — | 2026-12-02 |
+| 10 | [Quality Assurance medewerker](https://europa.eu/eures/portal/jv-se/jv-detail/NzhmNmE4MzctZjg1NC00ZWY5LTk1MzctYzRiNjY0ZGU3NzYzIDM)<br><sub>Let's Work Inhouse - Barias · </sub> | Belgium | eures | _not stated_ | — | 2026-12-02 |
+| 10 | [QA Specialist MES \| Pharma \| Beerse](https://europa.eu/eures/portal/jv-se/jv-detail/NTJmM2E5ODEtNzEwMS00YWFmLTgxNTAtMDZjMmM4NmIzOGRlIDM)<br><sub>SELECT PROJECTS (Select) · </sub> | Belgium | eures | _not stated_ | — | 2026-12-02 |
+| 10 | [QA Senior Specialist - Quality Events & Product Quality](https://europa.eu/eures/portal/jv-se/jv-detail/MjYxMTI0LTA5IDE4MQ)<br><sub>Alvotech hf. · </sub> | Iceland | eures | _not stated_ | — | 2026-12-02 |
+| 7 | QA Tester (Work from Home): Test Real Apps and Websites<br><sub>Global App Testing · </sub> | Denmark | freehire | _not stated_ | remote | 2026-12-02 |
+| 17 | QA Engineer<br><sub>BookBeat · playwright, java, javascript, typescript</sub> | Stockholm, Sweden | freehire | _not stated_ | — | 2026-11-30 |
+| 11 | [QA Support Specialist till DRT Solutions i Lund](https://arbetsformedlingen.se/platsbanken/annonser/31780926)<br><sub>TNG Group AB · cypress, sql</sub> | Lund, Sweden | platsbanken | _not stated_ | — | 2026-11-26T10:30:43 |
+| 9 | [QA/QC Coördinator](https://europa.eu/eures/portal/jv-se/jv-detail/MjllMmU3ZGUtMGIxNC00NDVhLTllNmItNDM5YzRjOGIyOTUxIDM)<br><sub>WaW · </sub> | Belgium | eures | _not stated_ | — | 2026-11-24 |
+| 9 | [QA ingeniør](https://europa.eu/eures/portal/jv-se/jv-detail/OTdmZmEyY2QtZjgwNi00OTRhLWE3ODgtMTYyODYxZGYzNjYzIDI2MQ)<br><sub>TECHNOGARDEN AS AVD SANDVIKA · </sub> | Norway | eures | _not stated_ | — | 2026-11-04 |
 
 ## All active matches
 
@@ -54,45 +55,44 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 
 | Score | Role | Location | Source | Salary | Reloc | Posted |
 |------:|------|----------|--------|--------|-------|--------|
+| 10 | QA CAR-T Qualification Engineer \| Data Integrity & CAPA<br><sub>Pauwels Consulting · </sub> | Belgium | freehire | _not stated_ | — | 2026-12-03 |
+| 10 | QA Specialist Farmaceutische Productie - GMP (Vast of freelance)<br><sub>EngiFlex · </sub> | Geel, Belgium | freehire | _not stated_ | — | 2026-12-02 |
+| 10 | QA Validation Engineer - Life Sciences (Flanders)<br><sub>ALTEN · </sub> | Belgium | freehire | _not stated_ | — | 2026-12-02 |
 | 10 | QA CSV Specialist – execution systems and automation<br><sub>BioTalent · </sub> | Belgium | freehire | _not stated_ | — | 2026-12-02 |
+| 10 | [Quality Assurance medewerker](https://europa.eu/eures/portal/jv-se/jv-detail/YmUxYjZhZTAtNGQ5Yi00Yzg2LTgwMGEtMTc5N2Y4MWJmY2RhIDM)<br><sub>Let's Work · </sub> | Belgium | eures | _not stated_ | — | 2026-12-02 |
+| 10 | [Quality Assurance medewerker](https://europa.eu/eures/portal/jv-se/jv-detail/NzhmNmE4MzctZjg1NC00ZWY5LTk1MzctYzRiNjY0ZGU3NzYzIDM)<br><sub>Let's Work Inhouse - Barias · </sub> | Belgium | eures | _not stated_ | — | 2026-12-02 |
+| 10 | [QA Specialist MES \| Pharma \| Beerse](https://europa.eu/eures/portal/jv-se/jv-detail/NTJmM2E5ODEtNzEwMS00YWFmLTgxNTAtMDZjMmM4NmIzOGRlIDM)<br><sub>SELECT PROJECTS (Select) · </sub> | Belgium | eures | _not stated_ | — | 2026-12-02 |
 | 21 | QA Automation Architect<br><sub>Kingfisher IT · selenium, playwright, cypress, ci/cd, docker</sub> | Belgium | freehire | _not stated_ | — | 2026-12-01 |
 | 21 | QA Automation Architect<br><sub>Kingfisher Recruitment · selenium, playwright, cypress, ci/cd, docker</sub> | Belgium | freehire | _not stated_ | — | 2026-12-01 |
-| 21 | [Test Automation Engineer](https://europa.eu/eures/portal/jv-se/jv-detail/NjhmNjlmOTQtZjc5YS00N2U0LTljN2EtNTgyN2Q0YzZmM2E5IDM)<br><sub>ictjob.be · selenium, playwright, test automation, java, sql</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Test Automation Engineer](https://europa.eu/eures/portal/jv-se/jv-detail/ZTM1NzU1YTMtZjEyOC00MGQwLWI3MjctMmQyMzQyNTkwNzg3IDM)<br><sub>Kwery · selenium, playwright, test automation, java, sql</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Medior of Senior System QA Engineer (Python & Automation Testing) – Regio Roeselare](https://europa.eu/eures/portal/jv-se/jv-detail/NGY5MmI5MWItODk0Yy00ZjA1LTk1YTMtMjNkMDczOTYxOTI4IDM)<br><sub>Experis IT · selenium, playwright, cypress, python, bdd</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Senior System QA Engineer (Python & Automation Testing) – Regio Roeselare](https://europa.eu/eures/portal/jv-se/jv-detail/NTM1M2Y1YmQtMzc4My00MWQ4LTk2YmMtMmQwNDIwNTJhMzE5IDM)<br><sub>EXPERIS BELGIUM · selenium, playwright, cypress, python, bdd</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Senior Software Test Engineer](https://europa.eu/eures/portal/jv-se/jv-detail/MDExMjRmOGUtNTViNi00ZGEzLWI4OGItNGYwY2I1ZjQyYzA3IDM)<br><sub>Kingfisher Recruitment · selenium, playwright, cypress, ci/cd, docker</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
-| 21 | [Software Automation Test Engineer](https://europa.eu/eures/portal/jv-se/jv-detail/NmFlZmRjNWEtNTdiZi00YTJkLWFjNjktZmJlNTQ3NGIxYzY1IDM)<br><sub>Kingfisher Recruitment · selenium, playwright, cypress, ci/cd, docker</sub> | Belgium | eures | _not stated_ | — | 2026-12-01 |
 | 10 | QA Qualification Engineer<br><sub>Panda International · </sub> | Gent, Belgium | freehire | _not stated_ | — | 2026-12-01 |
 | 7 | QA Tester: Paid App Testing, Flexible Schedule<br><sub>Global App Testing · </sub> | Belgium | freehire | _not stated_ | remote | 2026-12-01 |
 | 11 | QA Validation Engineer<br><sub>Nalys · agile</sub> | Walloon Brabant, Belgium | freehire | _not stated_ | — | 2026-11-30 |
 | 10 | QA Specialist Pharma<br><sub>Akkodis · </sub> | Antwerp, Belgium | freehire | _not stated_ | — | 2026-11-28 |
 | 10 | QA Manager<br><sub>Trasis · </sub> | Ans, Belgium | freehire | _not stated_ | — | 2026-11-27 |
-| 21 | QA Engineer \| Digital Solutions \| Liège<br><sub>Sander · playwright, test automation, java, javascript, typescript</sub> | Liège, Belgium | freehire | _not stated_ | — | 2026-11-26 |
 | 10 | QA Specialist<br><sub>DPS Group Global · </sub> | Geel, Belgium | freehire | _not stated_ | — | 2026-11-26 |
 | 10 | QA specialist 1/12/2026 - 23/5/2027<br><sub>Randstad Belgium · </sub> | Aalter, Belgium | freehire | _not stated_ | — | 2026-11-26 |
 | 10 | QA Specialist<br><sub>Science Talents · </sub> | Geel, Belgium | freehire | _not stated_ | — | 2026-11-26 |
+| 9 | [QA/QC Coördinator](https://europa.eu/eures/portal/jv-se/jv-detail/MjllMmU3ZGUtMGIxNC00NDVhLTllNmItNDM5YzRjOGIyOTUxIDM)<br><sub>WaW · </sub> | Belgium | eures | _not stated_ | — | 2026-11-24 |
 
-### Canada (7)
+### Canada (5)
 
 | Score | Role | Location | Source | Salary | Reloc | Posted |
 |------:|------|----------|--------|--------|-------|--------|
+| 12 | QA Engineer III (Internal Systems)<br><sub>Solink · selenium, playwright</sub> | Canada | freehire | _not stated_ | remote | 2026-12-01 |
 | 17 | QA Automation specialist<br><sub>Tecsys Inc. · selenium, playwright, kubernetes, python, sql</sub> | Montreal, Canada | freehire | _not stated_ | remote | 2026-11-30 |
 | 14 | QA Engineer III (Internal Systems)<br><sub>Jobgether · selenium, playwright, automation framework</sub> | Canada, Canada | freehire | _not stated_ | remote | 2026-11-27 |
 | 10 | QA Engineer (Manual Testing)<br><sub>Velixo · postman, typescript, manual testing</sub> | Canada | freehire | _not stated_ | remote | 2026-11-27 |
 | 7 | QA Analyst<br><sub>PolicyMe · </sub> | Toronto, Canada | freehire | _not stated_ | remote | 2026-11-27 |
-| 16 | QA Automation Analyst<br><sub>J.D. Power · playwright, postman, java, javascript, typescript</sub> | Canada | freehire | _not stated_ | remote | 2026-11-26 |
-| 14 | QA Automation – Python ETL SQL (1903) 75-80/hr<br><sub>Direct IT Recruiting Inc. · automation framework, ci/cd, python, sql, agile</sub> | Canada | freehire | _not stated_ | remote | 2026-11-26 |
-| 12 | QA Engineer III (Internal Systems)<br><sub>Solink · selenium, playwright</sub> | Canada | freehire | _not stated_ | remote | 2026-11-25 |
 
-### Denmark (4)
+### Denmark (5)
 
 | Score | Role | Location | Source | Salary | Reloc | Posted |
 |------:|------|----------|--------|--------|-------|--------|
-| 25 | [Customer Engagement \| Aarhus, Aalborg or Copenhagen \| Full-time](https://europa.eu/eures/portal/jv-se/jv-detail/YzI5ZmM5NmUtMGY1Mi00NDhkLThlNDAtM2IwNDQxYTI2MjEzIDc)<br><sub>Fellowmind DK - Frb. · playwright, cypress, postman, test automation, ci/cd</sub> | Denmark | eures | _not stated_ | — | 2026-12-01 |
+| 13 | QA & Automation Engineer<br><sub>Continia Software A/S · test automation</sub> | Aalborg, Denmark | freehire | _not stated_ | — | 2026-12-02 |
+| 10 | QA & Test Lead<br><sub>Continia Software A/S · </sub> | Aalborg, Denmark | freehire | _not stated_ | — | 2026-12-02 |
+| 7 | QA Tester (Work from Home): Test Real Apps and Websites<br><sub>Global App Testing · </sub> | Denmark | freehire | _not stated_ | remote | 2026-12-02 |
 | 10 | QA Tech<br><sub>Baxter A/S · </sub> | Denmark | freehire | _not stated_ | — | 2026-12-01 |
 | 10 | QA Manager hos House of Pouches<br><sub>House of Pouches · </sub> | Denmark | freehire | _not stated_ | — | 2026-11-29 |
-| 18 | QA Engineer<br><sub>Frameo · appium, python, typescript, jmeter, k6</sub> | Denmark | freehire | _not stated_ | — | 2026-11-25 |
 
 ### Finland (1)
 
@@ -100,29 +100,35 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 |------:|------|----------|--------|--------|-------|--------|
 | 10 | QA/QC<br><sub>Crystal Air Ltd · </sub> | Vaasa, Finland | freehire | _not stated_ | — | 2026-11-26 |
 
-### United Kingdom (3)
+### United Kingdom (2)
 
 | Score | Role | Location | Source | Salary | Reloc | Posted |
 |------:|------|----------|--------|--------|-------|--------|
-| 10 | QA Automation Engineer - Python (Remote)<br><sub>remotestar-team · python, sql</sub> | Cambourne, United Kingdom | freehire | _not stated_ | remote | 2026-11-30 |
+| 10 | QA Automation Engineer - Python (Remote)<br><sub>remotestar-team · python, sql</sub> | Cambourne, United Kingdom | freehire | _not stated_ | remote | 2026-12-02 |
 | 7 | QA/QC Engineer<br><sub>JAB Recruitment · </sub> | Aberdeen, United Kingdom | freehire | _not stated_ | remote | 2026-11-29 |
-| 24 | QA Engineer – SaaS / Test Automation<br><sub>Intec Select · selenium, playwright, cypress, test automation, java</sub> | United Kingdom, United Kingdom | freehire | _not stated_ | remote | 2026-11-25 |
 
-### Netherlands (6)
+### Iceland (1)
 
 | Score | Role | Location | Source | Salary | Reloc | Posted |
 |------:|------|----------|--------|--------|-------|--------|
+| 10 | [QA Senior Specialist - Quality Events & Product Quality](https://europa.eu/eures/portal/jv-se/jv-detail/MjYxMTI0LTA5IDE4MQ)<br><sub>Alvotech hf. · </sub> | Iceland | eures | _not stated_ | — | 2026-12-02 |
+
+### Netherlands (4)
+
+| Score | Role | Location | Source | Salary | Reloc | Posted |
+|------:|------|----------|--------|--------|-------|--------|
+| 15 | QA Engineer<br><sub>S4D · cypress, sql, agile</sub> | Amsterdam, Netherlands | freehire | _not stated_ | — | 2026-12-02 |
 | 10 | QA Manager at Pré Pain<br><sub>DUPP · </sub> | Oldenzaal, Netherlands | freehire | _not stated_ | — | 2026-11-30 |
 | 10 | QA Specialist<br><sub>tateandlyle · </sub> | Koog aan de Zaan, Netherlands | freehire | _not stated_ | — | 2026-11-30 |
 | 15 | QA Engineer (NL)<br><sub>youngones · java, javascript, typescript, agile</sub> | Breda, Netherlands | freehire | _not stated_ | — | 2026-11-27 |
-| 10 | QA Coördinator<br><sub>ADM · </sub> | Netherlands | freehire | _not stated_ | — | 2026-11-26 |
-| 10 | QA Operations Team Lead Review & Disposition<br><sub>Gilead Sciences · </sub> | Hoofddorp, Netherlands | freehire | _not stated_ | — | 2026-11-26 |
-| 10 | QA Operations Team Lead Review & Disposition<br><sub>gilead · </sub> | Hoofddorp, Netherlands | freehire | _not stated_ | — | 2026-11-26 |
 
-### Norway (12)
+### Norway (16)
 
 | Score | Role | Location | Source | Salary | Reloc | Posted |
 |------:|------|----------|--------|--------|-------|--------|
+| 10 | [Quality Assurance Engeneer](https://arbeidsplassen.nav.no/stillinger/stilling/1422f5bb-dc1f-4d4d-b43c-90bcd78b9c5b)<br><sub>Kongsberg Gruppen Kongsberg Defence & Aerospace - Missiles & Aerostructures, Arsenalet · </sub> | Kongsberg, Norway | nav | _not stated_ | — | 2026-12-03 |
+| 10 | [Test Engineer](https://arbeidsplassen.nav.no/stillinger/stilling/fd8b736d-f149-4edf-aa2a-c6f1d905238b)<br><sub>NES ADVANTAGE AS · </sub> | Kristiansand S, Norway | nav | _not stated_ | — | 2026-12-02 |
+| 10 | [Sikre kvalitet i komplekse systemer – Vi søker Quality Assurance Ingeniør](https://europa.eu/eures/portal/jv-se/jv-detail/MTQyMmY1YmItZGMxZi00ZDRkLWI0M2MtOTBiY2Q3OGI5YzViIDI2MQ)<br><sub> · </sub> | Norway | eures | _not stated_ | — | 2026-12-02 |
 | 10 | [Loop Tester](https://arbeidsplassen.nav.no/stillinger/stilling/80812e3d-d7be-4f42-a007-e5a137fcf915)<br><sub>HEAD ENERGY CONSULTING AS AVD STAVANGER · </sub> | Sagvåg, Norway | nav | _not stated_ | — | 2026-11-30 |
 | 12 | [Manufacturing Test Engineer, R&D](https://arbeidsplassen.nav.no/stillinger/stilling/3d639b63-9c79-43c7-bee6-b4b7360a44cc)<br><sub>ELTEK NORWAY AS · python</sub> | Drammen, Norway | nav | _not stated_ | — | 2026-11-26 |
 | 9 | [Senior Automation Engineer](https://arbeidsplassen.nav.no/stillinger/stilling/ae5d900b-c3b8-49b7-8dd8-5b8f19c54d0e)<br><sub>AIBEL AS AVD HARSTAD · </sub> | Harstad, Norway | nav | _not stated_ | — | 2026-11-17 |
@@ -131,15 +137,26 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 | 9 | [Responsible Engineer – Test Engineer](https://arbeidsplassen.nav.no/stillinger/stilling/7b912c0d-cb69-401b-b7c4-6111816b1352)<br><sub>SIEMENS ENERGY AS AVD TRONDHEIM · </sub> | Trondheim, Norway | nav | _not stated_ | — | 2026-11-13 |
 | 9 | [Global Test Engineer](https://arbeidsplassen.nav.no/stillinger/stilling/73ec3fc8-84cb-4122-b96d-e6fbe328b88f)<br><sub>KONGSBERG DEFENCE & AEROSPACE AS AVD KONGSBERG · </sub> | Kongsberg, Norway | nav | _not stated_ | — | 2026-11-10 |
 | 9 | [Kvalitetsingeniør (QA/ HSQE)](https://arbeidsplassen.nav.no/stillinger/stilling/97ffa2cd-f806-494a-a788-162861df3663)<br><sub>TECHNOGARDEN AS AVD SANDVIKA · </sub> | Sandvika, Norway | nav | _not stated_ | — | 2026-11-04 |
+| 9 | [QA ingeniør](https://europa.eu/eures/portal/jv-se/jv-detail/OTdmZmEyY2QtZjgwNi00OTRhLWE3ODgtMTYyODYxZGYzNjYzIDI2MQ)<br><sub>TECHNOGARDEN AS AVD SANDVIKA · </sub> | Norway | eures | _not stated_ | — | 2026-11-04 |
 | 9 | [Senior Instrument/Automation Engineer](https://arbeidsplassen.nav.no/stillinger/stilling/7b1eb7b0-0a78-49a3-89d5-1d024d01c3b4)<br><sub>AIBEL AS AVD HARSTAD · </sub> | Harstad, Norway | nav | _not stated_ | — | 2026-11-03 |
 | 8 | [QA Manager](https://arbeidsplassen.nav.no/stillinger/stilling/f4efdebe-31c7-4d27-b3d7-4ac50c9ed9b2)<br><sub>NORDSCALE OPERATIONS AS · </sub> | Bjerkvik, Norway | nav | _not stated_ | — | 2026-10-30 |
 | 14 | [Senior Software Engineer, Test Automation](https://arbeidsplassen.nav.no/stillinger/stilling/d85dd0b0-99b3-4517-8a08-dac37eb00931)<br><sub>SIX ROBOTICS AS · test automation, ci/cd, python</sub> | Oslo, Norway | nav | _not stated_ | — | 2026-06-19 |
 | 8 | [Loop Test Engineer](https://arbeidsplassen.nav.no/stillinger/stilling/c685d5f1-cdf5-492f-8576-9675f135d8b6)<br><sub>EURORESSURS AS AVD SANDNES · </sub> | Sandnes, Norway | nav | _not stated_ | — | 2025-09-18 |
 
-### Sweden (125)
+### Sweden (132)
 
 | Score | Role | Location | Source | Salary | Reloc | Posted |
 |------:|------|----------|--------|--------|-------|--------|
+| 20 | [Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31808334)<br><sub>Bytelope AB · playwright, postman, ci/cd, java, javascript</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-12-03T07:06:25 |
+| 12 | [Erfaren Test Engineer med fokus på testautomation och kvalitet](https://arbetsformedlingen.se/platsbanken/annonser/31806468)<br><sub>Gigstep AB · python</sub> | Lund, Sweden | platsbanken | _not stated_ | — | 2026-12-02T14:37:21 |
+| 10 | [QA Tech](https://arbetsformedlingen.se/platsbanken/annonser/31806878)<br><sub>Baxter Medical Aktiebolag · </sub> | Luleå, Sweden | platsbanken | _not stated_ | — | 2026-12-02T15:24:00 |
+| 10 | [QA & Support Specialist](https://arbetsformedlingen.se/platsbanken/annonser/31804198)<br><sub>Edge of Talent AB · </sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-12-02T10:00:18 |
+| 10 | [Senior Hardware Test Engineer - 21114](https://arbetsformedlingen.se/platsbanken/annonser/31803463)<br><sub>Veritaz AB · </sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-12-02T08:16:05 |
+| 10 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31804793)<br><sub>NXT Interim Malmö AB · </sub> | Karlskrona, Sweden | platsbanken | _not stated_ | — | 2026-12-02T11:05:25 |
+| 10 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31803980)<br><sub>UNIK Resurs i Sverige AB · </sub> | Karlskrona, Sweden | platsbanken | _not stated_ | — | 2026-12-02T09:37:28 |
+| 10 | [Supplier Quality Engineer  Leverantörskvalitet & Tillverkningsindustri](https://arbetsformedlingen.se/platsbanken/annonser/31808102)<br><sub>Hykmann Global Business Solutions AB · </sub> | Karlskrona, Sweden | platsbanken | _not stated_ | — | 2026-12-02T21:25:35 |
+| 10 | QA Tech<br><sub>BAXTER Liko AB · </sub> | Luleå, Sweden | freehire | _not stated_ | — | 2026-12-02 |
+| 10 | QA & Support Specialist<br><sub>Edge of Talent · </sub> | Stockholm, Sweden | freehire | _not stated_ | — | 2026-12-02 |
 | 13 | [Test Lead for Android-based Communication Systems](https://arbetsformedlingen.se/platsbanken/annonser/31799543)<br><sub>Infotiv AB · appium, ci/cd, jenkins, python</sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-12-01T11:16:29 |
 | 12 | [QA Engineer  Web & Mobile](https://arbetsformedlingen.se/platsbanken/annonser/31801362)<br><sub>Soros Consulting AB · postman, agile</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-12-01T14:33:20 |
 | 10 | [QA/QC Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31799459)<br><sub>Gemkom Engineering and Machinery Filial · </sub> | Boden, Sweden | platsbanken | _not stated_ | — | 2026-12-01T11:12:45 |
@@ -150,6 +167,7 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 | 10 | [Supplier Quality Engineer - Surface Treatment](https://arbetsformedlingen.se/platsbanken/annonser/31798227)<br><sub>Volvo Business Services Aktiebolag · </sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-12-01T09:25:07 |
 | 10 | QA/QC Engineer<br><sub>Gemkom Engineering & Machinery Filial · </sub> | Boden, Sweden | freehire | _not stated_ | — | 2026-12-01 |
 | 9 | [Software Tester for Mission-Critical Communication Systems](https://arbetsformedlingen.se/platsbanken/annonser/31799765)<br><sub>Infotiv AB · python</sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-12-01T11:30:42 |
+| 17 | QA Engineer<br><sub>BookBeat · playwright, java, javascript, typescript</sub> | Stockholm, Sweden | freehire | _not stated_ | — | 2026-11-30 |
 | 14 | [Senior Test Automation Engineer  Stockholm](https://arbetsformedlingen.se/platsbanken/annonser/31795898)<br><sub>Soros Consulting AB · test automation, ci/cd</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-30T16:04:10 |
 | 13 | QA Engineer - Test Automation & D365<br><sub>ExcelGens, Inc. · test automation</sub> | Malmö, Sweden | freehire | _not stated_ | — | 2026-11-30 |
 | 12 | [QA Engineer – webb och mobil](https://arbetsformedlingen.se/platsbanken/annonser/31792852)<br><sub>Agile Resources AB · postman, agile</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-30T10:56:13 |
@@ -174,21 +192,20 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 | 10 | QA Supplier Lifecycle Manager<br><sub>Fresenius-Kabi AB, Fresenius Kabi AB · </sub> | Kungsängen, Sweden | freehire | _not stated_ | — | 2026-11-27 |
 | 14 | QA Engineer<br><sub>Deploja AB · test automation, agile</sub> | Malmö, Sweden | freehire | _not stated_ | — | 2026-11-26 |
 | 14 | QA Engineer – Web & Mobile<br><sub>Deploja AB · api testing, postman, agile</sub> | Solna, Sweden | freehire | _not stated_ | — | 2026-11-26 |
-| 14 | QA Support Specialist till DRT Solutions i Lund<br><sub>DRT Solutions i Lund · cypress, sql</sub> | Lund, Sweden | freehire | _not stated_ | — | 2026-11-26 |
-| 14 | QA Support Specialist till DRT Solutions i Lund<br><sub>TNG Group AB · cypress, sql</sub> | Lund, Sweden | freehire | _not stated_ | — | 2026-11-26 |
 | 12 | [Testingenjör inom inbyggda system](https://arbetsformedlingen.se/platsbanken/annonser/31779989)<br><sub>Sigma Technology Embedded Solutions AB · python</sub> | Jönköping, Sweden | platsbanken | _not stated_ | — | 2026-11-26T08:58:37 |
+| 11 | [QA Support Specialist till DRT Solutions i Lund](https://arbetsformedlingen.se/platsbanken/annonser/31780926)<br><sub>TNG Group AB · cypress, sql</sub> | Lund, Sweden | platsbanken | _not stated_ | — | 2026-11-26T10:30:43 |
 | 10 | [Quality Assurance Specialist](https://arbetsformedlingen.se/platsbanken/annonser/31781226)<br><sub>Hitachi Energy Sweden AB · </sub> | Oskarshamn, Sweden | platsbanken | _not stated_ | — | 2026-11-26T11:18:34 |
 | 10 | [Hardware Quality Assurance Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31783731)<br><sub>MultiMind Holding AB · </sub> | Karlskoga, Sweden | platsbanken | _not stated_ | — | 2026-11-26T17:02:19 |
 | 10 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31779743)<br><sub>Hitachi Energy Sweden AB · </sub> | Västerås, Sweden | platsbanken | _not stated_ | — | 2026-11-26T08:00:45 |
-| 13 | [QA](https://arbetsformedlingen.se/platsbanken/annonser/31775569)<br><sub>Barona Professionals AB · test automation</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-25T09:21:38 |
-| 13 | [QA Lead](https://arbetsformedlingen.se/platsbanken/annonser/31775310)<br><sub>Barona Professionals AB · test automation</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-25T08:48:50 |
-| 12 | [Junior MEMS Test Engineer – Photonics](https://arbetsformedlingen.se/platsbanken/annonser/31778887)<br><sub>Silex Microsystems AB · python</sub> | Järfälla, Sweden | platsbanken | _not stated_ | — | 2026-11-25T16:37:17 |
-| 11 | [Test Lead – HR Transformation & SAP SuccessFactors](https://arbetsformedlingen.se/platsbanken/annonser/31775319)<br><sub>Agile Resources AB · agile</sub> | Södertälje, Sweden | platsbanken | _not stated_ | — | 2026-11-25T08:49:59 |
-| 11 | [Test Lead inom HR-system](https://arbetsformedlingen.se/platsbanken/annonser/31775342)<br><sub>Agile Resources AB · agile</sub> | Södertälje, Sweden | platsbanken | _not stated_ | — | 2026-11-25T08:49:45 |
-| 10 | [Chef Quality Assurance & Continuous Improvement](https://arbetsformedlingen.se/platsbanken/annonser/31778864)<br><sub>SAAB Aktiebolag · </sub> | Karlskrona, Sweden | platsbanken | _not stated_ | — | 2026-11-25T16:39:08 |
-| 10 | [Customer Quality Assurance](https://arbetsformedlingen.se/platsbanken/annonser/31779162)<br><sub>JOST Umeå Aktiebolag · </sub> | Umeå, Sweden | platsbanken | _not stated_ | — | 2026-11-25T17:43:07 |
-| 10 | [High Power Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31775446)<br><sub>Hitachi Energy Sweden AB · </sub> | Ludvika, Sweden | platsbanken | _not stated_ | — | 2026-11-25T09:07:35 |
-| 10 | [Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31777013)<br><sub>Epiroc Rock Drills Aktiebolag · </sub> | Örebro, Sweden | platsbanken | _not stated_ | — | 2026-11-25T12:25:05 |
+| 12 | [QA](https://arbetsformedlingen.se/platsbanken/annonser/31775569)<br><sub>Barona Professionals AB · test automation</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-25T09:21:38 |
+| 12 | [QA Lead](https://arbetsformedlingen.se/platsbanken/annonser/31775310)<br><sub>Barona Professionals AB · test automation</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-25T08:48:50 |
+| 11 | [Junior MEMS Test Engineer – Photonics](https://arbetsformedlingen.se/platsbanken/annonser/31778887)<br><sub>Silex Microsystems AB · python</sub> | Järfälla, Sweden | platsbanken | _not stated_ | — | 2026-11-25T16:37:17 |
+| 10 | [Test Lead – HR Transformation & SAP SuccessFactors](https://arbetsformedlingen.se/platsbanken/annonser/31775319)<br><sub>Agile Resources AB · agile</sub> | Södertälje, Sweden | platsbanken | _not stated_ | — | 2026-11-25T08:49:59 |
+| 10 | [Test Lead inom HR-system](https://arbetsformedlingen.se/platsbanken/annonser/31775342)<br><sub>Agile Resources AB · agile</sub> | Södertälje, Sweden | platsbanken | _not stated_ | — | 2026-11-25T08:49:45 |
+| 9 | [Chef Quality Assurance & Continuous Improvement](https://arbetsformedlingen.se/platsbanken/annonser/31778864)<br><sub>SAAB Aktiebolag · </sub> | Karlskrona, Sweden | platsbanken | _not stated_ | — | 2026-11-25T16:39:08 |
+| 9 | [Customer Quality Assurance](https://arbetsformedlingen.se/platsbanken/annonser/31779162)<br><sub>JOST Umeå Aktiebolag · </sub> | Umeå, Sweden | platsbanken | _not stated_ | — | 2026-11-25T17:43:07 |
+| 9 | [High Power Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31775446)<br><sub>Hitachi Energy Sweden AB · </sub> | Ludvika, Sweden | platsbanken | _not stated_ | — | 2026-11-25T09:07:35 |
+| 9 | [Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31777013)<br><sub>Epiroc Rock Drills Aktiebolag · </sub> | Örebro, Sweden | platsbanken | _not stated_ | — | 2026-11-25T12:25:05 |
 | 16 | [Senior Test Automation Engineer - 20946](https://arbetsformedlingen.se/platsbanken/annonser/31771474)<br><sub>Veritaz AB · api testing, test automation, ci/cd, performance testing</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-24T11:52:50 |
 | 12 | [QA Lead (vikariat under föräldraledighet) – Fujitsu via Barona](https://arbetsformedlingen.se/platsbanken/annonser/31772111)<br><sub>Barona Professionals AB · test automation</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-24T13:26:53 |
 | 10 | [Infotainment Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31774075)<br><sub>Agile Resources AB · agile</sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-11-24T16:37:25 |
@@ -206,14 +223,13 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 | 6 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31766868)<br><sub>Centio Consulting Group AB · </sub> | Linköping, Sweden | platsbanken | _not stated_ | — | 2026-11-23T13:43:39 |
 | 9 | [Supplier Quality Engineer - SQE](https://arbetsformedlingen.se/platsbanken/annonser/31763053)<br><sub>NDP IT AB · </sub> | Ludvika, Sweden | platsbanken | _not stated_ | — | 2026-11-22T10:20:30 |
 | 11 | [Junior Test Engineer - Stoneridge](https://arbetsformedlingen.se/platsbanken/annonser/31758242)<br><sub>Oak Consultant Group AB · python</sub> | Örebro, Sweden | platsbanken | _not stated_ | — | 2026-11-20T11:58:00 |
-| 9 | [Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31756063)<br><sub>Aktiebolaget Tetra Pak · </sub> | Lund, Sweden | platsbanken | _not stated_ | — | 2026-11-20T08:44:00 |
 | 9 | [Junior Production Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31758968)<br><sub>Friday Väst AB · </sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-20T13:22:03 |
 | 9 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31761518)<br><sub>Randstad AB · </sub> | Norrköping, Sweden | platsbanken | _not stated_ | — | 2026-11-20T17:29:50 |
 | 12 | [Senior QA Lead till fintech-bolag i Stockholm](https://arbetsformedlingen.se/platsbanken/annonser/31752007)<br><sub>Infuse Talent AB · test automation</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-19T10:45:39 |
 | 9 | [Vehicle Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31754554)<br><sub>WANVE Sweden AB · </sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-19T17:20:55 |
 | 9 | [Production Quality Engineer till Försvarsindustrin!](https://arbetsformedlingen.se/platsbanken/annonser/31753738)<br><sub>Framtiden i Sverige AB · </sub> | Linköping, Sweden | platsbanken | _not stated_ | — | 2026-11-19T15:33:34 |
-| 11 | [Software Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31749903)<br><sub>Electrolux Professional AB (publ) · python</sub> | Ljungby, Sweden | platsbanken | _not stated_ | — | 2026-11-18T17:34:15 |
 | 11 | [Senior Test Engineer till Malmö!](https://arbetsformedlingen.se/platsbanken/annonser/31747777)<br><sub>Academic Work Sweden AB · python</sub> | Malmö, Sweden | platsbanken | _not stated_ | — | 2026-11-18T13:29:17 |
+| 11 | [Software Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31749903)<br><sub>Electrolux Professional AB (publ) · python</sub> | Ljungby, Sweden | platsbanken | _not stated_ | — | 2026-11-18T17:34:15 |
 | 9 | [QA Supplier Quality Specialist](https://arbetsformedlingen.se/platsbanken/annonser/31746616)<br><sub>Q-Med Aktiebolag · </sub> | Uppsala, Sweden | platsbanken | _not stated_ | — | 2026-11-18T10:57:25 |
 | 23 | [Test Automation Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31740437)<br><sub>AFRY AB · selenium, playwright, postman, test automation, python</sub> | Solna, Sweden | platsbanken | _not stated_ | — | 2026-11-17T10:28:24 |
 | 13 | [Software System Tester  Manual Testing & Test Automation](https://arbetsformedlingen.se/platsbanken/annonser/31744649)<br><sub>Hykmann Global Business Solutions AB · test automation, manual testing</sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-11-17T22:06:25 |
@@ -227,7 +243,6 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 | 9 | [Supplier Quality Assurance (SQA) till gasturbintillverkare](https://arbetsformedlingen.se/platsbanken/annonser/31725172)<br><sub>Skill Kompetenspartner AB · </sub> | Finspång, Sweden | platsbanken | _not stated_ | — | 2026-11-13T08:24:55 |
 | 9 | [Quality Engineer till vår kund – spännande möjlighet!](https://arbetsformedlingen.se/platsbanken/annonser/31725366)<br><sub>NN Bemanning & Rekrytering AB · </sub> | Västervik, Sweden | platsbanken | _not stated_ | — | 2026-11-13T08:49:10 |
 | 9 | [Software Developer \| QA Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31722766)<br><sub>Conrec Infinity AB · </sub> | Malmö, Sweden | platsbanken | _not stated_ | — | 2026-11-12T15:07:55 |
-| 12 | [Flight Test Engineer Flight Control System](https://arbetsformedlingen.se/platsbanken/annonser/31714511)<br><sub>SAAB Aktiebolag · jenkins, python</sub> | Linköping, Sweden | platsbanken | _not stated_ | — | 2026-11-11T09:20:38 |
 | 9 | [Quality Assurance Specialist to our client in Malmö!](https://arbetsformedlingen.se/platsbanken/annonser/31718217)<br><sub>Academic Work Sweden AB · </sub> | Malmö, Sweden | platsbanken | _not stated_ | — | 2026-11-11T16:03:47 |
 | 9 | [Suppllier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31712950)<br><sub>SAAB Aktiebolag · </sub> | Linköping, Sweden | platsbanken | _not stated_ | — | 2026-11-10T17:20:17 |
 | 9 | [Supplier Quality Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31704669)<br><sub>ABB AB · </sub> | Västerås, Sweden | platsbanken | _not stated_ | — | 2026-11-09T13:22:35 |
@@ -237,7 +252,6 @@ Baseline: **60,000 EUR/yr** in PT. A ✅ marks pay that meets the standard-of-li
 | 16 | [Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31696739)<br><sub>Tata Technologies Nordics AB · test automation, ci/cd, jenkins, python</sub> | Göteborg, Sweden | platsbanken | _not stated_ | — | 2026-11-06T13:24:10 |
 | 11 | [Propulsion Test Engineer (m/f/d)](https://arbetsformedlingen.se/platsbanken/annonser/31699457)<br><sub>Isar Aerospace Sweden AB · python</sub> | Kiruna, Sweden | platsbanken | _not stated_ | — | 2026-11-06T17:24:50 |
 | 9 | [Design Quality Engineer till ledande företag inom flygindustrin!](https://arbetsformedlingen.se/platsbanken/annonser/31693033)<br><sub>Framtiden i Sverige AB · </sub> | Linköping, Sweden | platsbanken | _not stated_ | — | 2026-11-05T17:20:32 |
-| 21 | [Senior Test Automation Engineer needed!](https://arbetsformedlingen.se/platsbanken/annonser/31686627)<br><sub>Perido AB · test automation, automation framework, ci/cd, python, java</sub> | Stockholm, Sweden | platsbanken | _not stated_ | — | 2026-11-04T17:12:57 |
 | 16 | [Radio Frequency Test Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31682514)<br><sub>Academic Work Sweden AB · python, sql</sub> | Stockholm, Sweden | platsbanken | _not stated_ | 🛂 yes | 2026-11-04T09:03:46 |
 | 9 | [QA testare - Manuell testning](https://arbetsformedlingen.se/platsbanken/annonser/31685747)<br><sub>Gigstep AB · </sub> | Lund, Sweden | platsbanken | _not stated_ | — | 2026-11-04T15:27:39 |
 | 9 | [Lab Test Engineer – Sound and Vibration](https://arbetsformedlingen.se/platsbanken/annonser/31683443)<br><sub>NIBE Aktiebolag · </sub> | Markaryd, Sweden | platsbanken | _not stated_ | — | 2026-11-04T10:55:24 |
