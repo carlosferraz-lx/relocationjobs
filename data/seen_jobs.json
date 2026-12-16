@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-16",
- "count": 1990,
+ "count": 2004,
  "seen": {
   "c8b245d66cb9a212": {
    "title": "QA Engineer / Test Automation Engineer",
@@ -11940,6 +11940,90 @@
    "title": "Quality Engineer | Voeding",
    "company": "Kingfisher Recruitment",
    "country": "BE",
+   "first_seen": "2026-12-16"
+  },
+  "a8292661b01fe9ef": {
+   "title": "Test Automation Engineer",
+   "company": "AFRY AB",
+   "country": "SE",
+   "first_seen": "2026-12-16"
+  },
+  "c18301f10d9b6cee": {
+   "title": "Test Automation Engineer",
+   "company": "Smals",
+   "country": "BE",
+   "first_seen": "2026-12-16"
+  },
+  "9ee123fea5916677": {
+   "title": "QA Engineer / Tester",
+   "company": "",
+   "country": "NL",
+   "first_seen": "2026-12-16"
+  },
+  "737ca5bc30a74de9": {
+   "title": "Hardware Test Engineer",
+   "company": "Optics11",
+   "country": "NL",
+   "first_seen": "2026-12-16"
+  },
+  "d3e21d24e7b0e4b4": {
+   "title": "QA Engineer",
+   "company": "Audinate",
+   "country": "BE",
+   "first_seen": "2026-12-16"
+  },
+  "693bf37f1736244a": {
+   "title": "Software Test Lead",
+   "company": "Procruitment AB",
+   "country": "SE",
+   "first_seen": "2026-12-16"
+  },
+  "ccc69b790670bacc": {
+   "title": "QA Manager ja tiimiesihenkilö – Kyberturvallisuus",
+   "company": "Insta",
+   "country": "FI",
+   "first_seen": "2026-12-16"
+  },
+  "68a27b5673c28740": {
+   "title": "Senior Quality Assurance Manager - Camurus (Lund)",
+   "company": "TOBLOR Consulting AB",
+   "country": "SE",
+   "first_seen": "2026-12-16"
+  },
+  "9c7228cad6de0676": {
+   "title": "Penetration Testers & Red Teamers",
+   "company": "EY BMF AS",
+   "country": "NO",
+   "first_seen": "2026-12-16"
+  },
+  "85e405a2db1206ed": {
+   "title": "QA specialist - Life Science",
+   "company": "Knightec Group Sweden",
+   "country": "SE",
+   "first_seen": "2026-12-16"
+  },
+  "aea6e2b4cd62390f": {
+   "title": "QA Expert Sterile Manufacturing",
+   "company": "UCB",
+   "country": "BE",
+   "first_seen": "2026-12-16"
+  },
+  "d16e10626213a2be": {
+   "title": "QA specialist - Life Science",
+   "company": "Knightec Group",
+   "country": "SE",
+   "first_seen": "2026-12-16"
+  },
+  "a827e22e3be3355e": {
+   "title": "Quality assurance Engineer",
+   "company": "OXIDA",
+   "country": "BE",
+   "first_seen": "2026-12-16"
+  },
+  "db54ea9a7d0c9093": {
+   "title": "Test Engineer  trådlös kommunikationsutrustning",
+   "company": "Soros Consulting AB",
+   "country": "SE",
    "first_seen": "2026-12-16"
   }
  }
